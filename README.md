@@ -1,9 +1,3 @@
-## © Copyright & Usage Notice / Авторские права
-
-**© 2026 inzelFox. All rights reserved.**  
-The source code in this repository is made publicly visible strictly for **transparency, security inspection, and personal educational viewing**.  
-Copying, modifying, redistributing, or using any part of this code or assets in other projects without explicit permission from the author is prohibited.
-
 # Fox Simulator 🦊
 
 An interactive 2D simulation game written in Python and `pygame-ce` featuring sandbox exploration, dynamic anatomy, physiological simulation, and modding support.
@@ -50,3 +44,11 @@ The game supports custom prey (`.png` + `.json`) and Python scripts (`.py`) with
 
 The pre-built Windows `.exe` is packed into a single file using **Nuitka** without a paid code-signing certificate. Because Nuitka unpacks runtime libraries into a temporary folder on startup, some antivirus heuristics may flag it as a false positive.  
 **The complete, unencrypted source code is open right here in this repository so anyone can inspect or run it directly.**
+
+---
+
+## © Copyright & Usage Notice / Авторские права
+
+**© 2026 inzelFox. All rights reserved.**  
+The source code in this repository is made publicly visible strictly for **transparency, security inspection, and personal educational viewing**.  
+Copying, modifying, redistributing, or using any part of this code or assets in other projects without explicit permission from the author is prohibited.
