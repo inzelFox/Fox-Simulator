@@ -1,3 +1,15 @@
+---
+
+## © Copyright & Usage Notice / Авторские права
+
+**© 2026 inzelFox. All rights reserved.**  
+The source code in this repository is made publicly visible strictly for **transparency, security inspection, and personal educational viewing**.  
+Copying, modifying, redistributing, or using any part of this code or assets in other projects without explicit permission from the author is prohibited.
+
+**© 2026 inzelFox. Все права защищены.**  
+Исходный код в этом репозитории открыт исключительно для **прозрачности, проверки безопасности и ознакомления**.  
+Копирование, изменение, распространение или использование любой части кода и ресурсов в других проектах без прямого разрешения автора запрещено.
+
 # Fox Simulator 🦊
 
 An interactive 2D simulation game written in Python and `pygame-ce` featuring sandbox exploration, dynamic anatomy, physiological simulation, and modding support.
