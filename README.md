@@ -8,7 +8,7 @@ An interactive 2D simulation game written in Python and `pygame-ce` featuring sa
 
 ## 📥 Download / Скачать
 
-* **[Download Windows Build (.exe) from Releases](https://github.com)**  
+* **[Download Windows Build (.exe) from Releases](https://github.com/inzelFox/Fox-Simulator/releases/tag/v1.0)**  
   *(No Python installation required — just download and run).*
 
 ---
