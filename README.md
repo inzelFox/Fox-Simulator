@@ -50,3 +50,4 @@ The pre-built Windows `.exe` is packed into a single file using **Nuitka** witho
 **© 2026 inzelFox. All rights reserved.**  
 The source code in this repository is made publicly visible strictly for **transparency, security inspection, and personal educational viewing**.  
 Copying, modifying, redistributing, or using any part of this code or assets in other projects without explicit permission from the author is prohibited.
+Players are permitted to download and run the game for personal use, as well as create and share independent mods using the official modding API.
