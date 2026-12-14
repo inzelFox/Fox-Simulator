@@ -45,7 +45,7 @@ The pre-built Windows `.exe` is packed into a single file using **Nuitka** witho
 
 ---
 
-## © Copyright & Usage Notice / Авторские права
+## © Copyright & Usage Notice
 
 **© 2026 inzelFox. All rights reserved.**  
 The source code in this repository is made publicly visible strictly for **transparency, security inspection, and personal educational viewing**.  
