@@ -1,5 +1,3 @@
----
-
 ## © Copyright & Usage Notice / Авторские права
 
 **© 2026 inzelFox. All rights reserved.**  
